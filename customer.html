@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Order Food</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+
+<body>
+
+<h1>🍔 Order Food</h1>
+
+<input id="orderBox" placeholder="Example: 1 Burger + Fries">
+
+<br><br>
+
+<button onclick="sendOrder()">Send Order</button>
+
+<br><br>
+
+<button onclick="askTime()">How much longer?</button>
+
+<h2 id="timeText"></h2>
+
+<script>
+checkTime()
+setInterval(checkTime,2000)
+</script>
+
+</body>
+</html>

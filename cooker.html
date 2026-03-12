@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Cooker Panel</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+
+<body>
+
+<h1>👨‍🍳 Cooker Panel</h1>
+
+<h2>Total Orders: <span id="count">0</span></h2>
+
+<button onclick="clearOrders()">Clear Orders</button>
+
+<ul id="orders"></ul>
+
+<h2>Reply Time</h2>
+
+<input id="timeBox" placeholder="Example: 5 minutes">
+
+<button onclick="sendTime()">Send Time</button>
+
+<audio id="ding">
+<source src="https://www.soundjay.com/buttons/sounds/button-3.mp3">
+</audio>
+
+<script>
+loadOrders()
+setInterval(loadOrders,2000)
+</script>
+
+</body>
+</html>

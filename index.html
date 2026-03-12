@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Dad's Burger Kitchen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🍔 Dad's Burger Kitchen</h1>
+
+<button onclick="location.href='customer.html'">
+Customer
+</button>
+
+<br><br>
+
+<button onclick="enterCooker()">
+Cooker
+</button>
+
+<script>
+
+function enterCooker(){
+
+let pass = prompt("Cooker password")
+
+if(pass === "burger123"){
+location.href = "cooker.html"
+}
+else{
+alert("Wrong password")
+}
+
+}
+
+</script>
+
+</body>
+</html>
